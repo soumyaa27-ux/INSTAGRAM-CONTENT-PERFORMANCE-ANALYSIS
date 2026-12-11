@@ -212,18 +212,6 @@ that particular duplicate-removal, missing-value-imputation, or
 outlier-treatment procedures were performed unless those steps are
 documented in the workbook.
 
-### Data preparation previews
-
-The following screenshots provide visual references for the data used in the project.
-
-**Data view — screenshot 1**
-
-![Supporting data view 1](./Result/Data%20screenshot%201.png)
-
-**Data view — screenshot 2**
-
-![Supporting data view 2](./Result/Data%20screenshot%202.png)
-
 ## Analysis and Dashboard
 
 The analysis workbook brings together spreadsheet-based calculations,
@@ -241,25 +229,24 @@ explore the available information. For exact KPI values, account
 rankings, best-performing periods, and other numerical findings, consult
 the analysis workbook and final report.
 
-### Interactive dashboard preview
+### Dashboard preview
 
-The main dashboard brings the key performance views together in one place.
+![Instagram content performance
+dashboard](./Result/Dashboard%20Screenshot.png)
 
-![Instagram content performance dashboard](./Result/Dashboard%20Screenshot.png)
+### Supporting result previews
 
-### Account-level analysis
+**Month-wise reach**
 
-![Account information screenshot](./Result/Account%20Information%20Screenshot.png)
+![Month-wise reach](./Result/month-wise%20reach%20screenshot.png)
 
-### Reach trend analysis
+**Followers gained**
 
-The month-wise view supports comparison of reach across the reporting period.
+![Followers gained](./Result/followers%20gained%20screenshot.png)
 
-![Month-wise reach screenshot](./Result/month-wise%20reach%20screenshot.png)
+**Account information**
 
-### Follower growth analysis
-
-![Followers gained screenshot](./Result/followers%20gained%20screenshot.png)
+![Account information](./Result/Account%20Information%20Screenshot.png)
 
 ## Project Workflow
 
